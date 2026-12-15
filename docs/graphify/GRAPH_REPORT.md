@@ -1,13 +1,13 @@
-# Graph Report - selfward-android  (2026-12-07)
+# Graph Report - selfward-android  (2026-12-15)
 
 ## Corpus Check
-- 241 files · ~372,251 words
+- 241 files · ~372,293 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 19 file(s) not represented in the graph (top: .xml 12, .properties 2, (none) 1)
 
 ## Summary
 - 2916 nodes · 8448 edges · 147 communities (62 shown, 85 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 509 edges (avg confidence: 0.72)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 510 edges (avg confidence: 0.72)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
